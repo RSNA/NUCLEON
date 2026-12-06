@@ -8,7 +8,7 @@ Each element and nuclide is declared as both a class and an individual (OWL 2 pu
 
 Ground-state data come from the International Atomic Energy Agency (IAEA) LiveChart of Nuclides (ENSDF evaluations) and isomer data from the NUBASE2020 evaluation; symbols and names follow IUPAC nomenclature. NUCLEON is linked to the Ontology of Chemical Elements, SNOMED CT, and the DICOM radiopharmaceutical isotope (CID 18) and PET radionuclide (CID 4020) context groups, so a nuclide can be resolved directly from a DICOM Radionuclide Code Sequence. Element names are provided in seven languages.
 
-{: .highlight } How to cite: Kahn CE Jr. NUCLEON: an ontology of chemical elements and nuclides for diagnostic and therapeutic nuclear medicine. J Imaging Inform Med 2026. https://doi.org/10.1007/s10278-026-02543-5.
+Kahn CE Jr. NUCLEON: an ontology of chemical elements and nuclides for diagnostic and therapeutic nuclear medicine. J Imaging Inform Med 2026. https://doi.org/10.1007/s10278-026-02543-5.
 
 NUCLEON is also available from [NCBO BioPortal](https://bioportal.bioontology.org/ontologies/NUCLEON).
 
